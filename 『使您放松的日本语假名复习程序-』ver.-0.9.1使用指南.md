@@ -2,6 +2,8 @@
 
 『使您放松的日本语假名复习程序 』ver. 0.9使用指南
 
+*该指南适用于0.9
+
 ## #0  开始
 
 ![README_img_1-2](https://i.loli.net/2021/02/04/atmK3NZ27GDiEqM.png)
